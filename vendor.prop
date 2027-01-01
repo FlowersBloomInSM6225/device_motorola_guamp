@@ -21,3 +21,6 @@ ro.hardware.keystore_desede=true
 
 # Radio
 ro.vendor.radio.imei.sv=29
+
+# Halcyon SoC prop
+ro.halcyon.soc.marketname=Qualcomm Snapdragon 662
